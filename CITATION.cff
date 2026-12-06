@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Amiodarone IV: model-dependent adequacy of the labelled infusion (simulation code and outputs)"
+type: software
+authors:
+  - family-names: Sivakumar
+    given-names: Raksana
+    orcid: "https://orcid.org/0009-0001-0282-2521"
+    affiliation: "JSS College of Pharmacy, Ooty, India"
+repository-code: "https://github.com/raksanasivakumar-web/amiodarone-iv-model-evaluation"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-06"
